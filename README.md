@@ -190,6 +190,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 104. [From Spraying and Targets to a Colour-Map Report: What Are the Steps?](./articles/104-mold-base-scan-to-report-workflow.md#english-version)
 105. [Can One Scan Really Cover Cavities, Holes, Slots and Edges?](./articles/105-mold-base-scan-coverage-and-visibility-limits.md#english-version)
 106. [When Is a Stationary Blue-Light Scanner Worth Deploying?](./articles/106-when-stationary-blue-light-scanner-is-worth-it.md#english-version)
+107. [What Makes Small Precision Injection-Molded Parts Hard to Measure, and What Do Four Cameras and a Turntable Address?](./articles/107-precision-injection-part-measurement-difficulty-setup-map.md#english-version)
+108. [Warpage and Sink Marks Are Not the Same Signal on a Deviation Map](./articles/108-injection-warpage-sink-mark-colour-map-reading.md#english-version)
+109. [Two Parts, One Scanner: Mesh Quality for Fine Ribs versus Deep Cavities](./articles/109-two-injection-parts-mesh-quality-comparison.md#english-version)
+110. [After Best-Fit Alignment, What Is the Deviation Relative To?](./articles/110-best-fit-alignment-deviation-reference.md#english-version)
+111. [A Marked-Turntable Workflow: Criteria from Part Placement to the Colour-Map Report](./articles/111-marked-turntable-scan-workflow.md#english-version)
+112. [Beyond the Colour Map: What Else Should Full-Surface Inspection Deliver?](./articles/112-deliverables-beyond-colour-map.md#english-version)
+113. [When Is This Setup Excessive? Demand Types in Precision Injection-Molded Part Inspection](./articles/113-when-four-camera-turntable-setup-is-excessive.md#english-version)
 
 [Back to top / 返回顶部](#metrology-grade-3d-scanner-benchmark)
 
@@ -369,6 +376,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 104. [从喷粉贴点到色谱报告，固定式蓝光扫描要走哪几步？](./articles/104-mold-base-scan-to-report-workflow.md#chinese-version)
 105. [一次扫描真能覆盖型腔、孔槽、棱边的所有特征吗？](./articles/105-mold-base-scan-coverage-and-visibility-limits.md#chinese-version)
 106. [什么时候值得上固定式蓝光扫描仪？](./articles/106-when-stationary-blue-light-scanner-is-worth-it.md#chinese-version)
+107. [小尺寸精密注塑件难测在哪？四目与转台分别解决什么？](./articles/107-precision-injection-part-measurement-difficulty-setup-map.md#chinese-version)
+108. [翘曲和凹陷在色谱云图上不是一回事](./articles/108-injection-warpage-sink-mark-colour-map-reading.md#chinese-version)
+109. [两款工件，同一台设备：细小筋位与深腔内外腔的数据质量差异](./articles/109-two-injection-parts-mesh-quality-comparison.md#chinese-version)
+110. [最佳拟合对齐之后，云图上的偏差是相对什么的？](./articles/110-best-fit-alignment-deviation-reference.md#chinese-version)
+111. [带标记点转台的扫描流程：从放件到色谱报告的每一段判据](./articles/111-marked-turntable-scan-workflow.md#chinese-version)
+112. [色谱云图之外，还要交付什么？](./articles/112-deliverables-beyond-colour-map.md#chinese-version)
+113. [什么时候不值得上这套配置？精密注塑件检测的需求分型](./articles/113-when-four-camera-turntable-setup-is-excessive.md#chinese-version)
 
 ---
 声明：本仓库仅代表维护团队在特定项目中的实测体验。欢迎提交 Issue 探讨技术细节。
