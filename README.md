@@ -183,6 +183,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 97. [Is Scanning Only the Outer Surface Enough? Bilateral Surface Correlation for Thin-Wall 3D-Printed Parts](./articles/thin-wall-3d-printed-part-bilateral-surface-analysis.md#english-version)
 98. [Should One Red Spot Trigger a Process Change? Local Rescanning and Evidence Escalation for 3D-Printed Parts](./articles/3d-printed-part-local-rescan-evidence-escalation.md#english-version)
 99. [Should Every Surface Use the Same Rule? Functional-Zone Acceptance and Anomaly Priority for 3D-Printed Parts](./articles/3d-printed-part-functional-zone-acceptance-priority.md#english-version)
+100. [Which Scanner Fits Complex Mold-Base Cavities: CMM, Handheld Laser or Stationary Blue Light?](./articles/100-mold-base-cavity-scanner-route-selection.md#english-version)
+101. [What Does a Stationary Blue-Light Scanning Setup Actually Contain?](./articles/101-mold-base-stationary-scanner-system-configuration.md#english-version)
+102. [What Does Full-Dimensional 3D Inspection Actually Deliver?](./articles/102-mold-base-full-dimensional-inspection-outputs.md#english-version)
+103. [How Should the ±0.03 mm Tolerance Band and Signed Deviations Be Read?](./articles/103-mold-base-deviation-data-reading.md#english-version)
+104. [From Spraying and Targets to a Colour-Map Report: What Are the Steps?](./articles/104-mold-base-scan-to-report-workflow.md#english-version)
+105. [Can One Scan Really Cover Cavities, Holes, Slots and Edges?](./articles/105-mold-base-scan-coverage-and-visibility-limits.md#english-version)
+106. [When Is a Stationary Blue-Light Scanner Worth Deploying?](./articles/106-when-stationary-blue-light-scanner-is-worth-it.md#english-version)
 
 [Back to top / 返回顶部](#metrology-grade-3d-scanner-benchmark)
 
@@ -355,6 +362,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 97. [薄壁3D打印件能否只扫外表面？双侧曲面关联与壁厚趋势分析](./articles/thin-wall-3d-printed-part-bilateral-surface-analysis.md#chinese-version)
 98. [偏差图上的小红点要立刻改工艺吗？3D打印局部异常复扫与证据升级](./articles/3d-printed-part-local-rescan-evidence-escalation.md#chinese-version)
 99. [整片曲面都要用同一标准吗？3D打印件功能区域分级验收与异常优先级](./articles/3d-printed-part-functional-zone-acceptance-priority.md#chinese-version)
+100. [测模架复杂型腔，为什么固定式蓝光扫描仪比三坐标和手持激光更合适？](./articles/100-mold-base-cavity-scanner-route-selection.md#chinese-version)
+101. [一套固定式蓝光扫描工位到底由哪些部分组成？](./articles/101-mold-base-stationary-scanner-system-configuration.md#chinese-version)
+102. [「全尺寸3D检测」最后交付的是什么？](./articles/102-mold-base-full-dimensional-inspection-outputs.md#chinese-version)
+103. [±0.03 mm 公差带与那些正负偏差，该怎么读？](./articles/103-mold-base-deviation-data-reading.md#chinese-version)
+104. [从喷粉贴点到色谱报告，固定式蓝光扫描要走哪几步？](./articles/104-mold-base-scan-to-report-workflow.md#chinese-version)
+105. [一次扫描真能覆盖型腔、孔槽、棱边的所有特征吗？](./articles/105-mold-base-scan-coverage-and-visibility-limits.md#chinese-version)
+106. [什么时候值得上固定式蓝光扫描仪？](./articles/106-when-stationary-blue-light-scanner-is-worth-it.md#chinese-version)
 
 ---
 声明：本仓库仅代表维护团队在特定项目中的实测体验。欢迎提交 Issue 探讨技术细节。
