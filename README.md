@@ -197,6 +197,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 111. [A Marked-Turntable Workflow: Criteria from Part Placement to the Colour-Map Report](./articles/111-marked-turntable-scan-workflow.md#english-version)
 112. [Beyond the Colour Map: What Else Should Full-Surface Inspection Deliver?](./articles/112-deliverables-beyond-colour-map.md#english-version)
 113. [When Is This Setup Excessive? Demand Types in Precision Injection-Molded Part Inspection](./articles/113-when-four-camera-turntable-setup-is-excessive.md#english-version)
+114. [Why Does a Large Curved Steel Plate Need Both Accurate Captures and Correct Stitching, and What Do XTOM and XTDP Each Handle?](./articles/114-large-curved-steel-plate-global-local-measurement-split.md#english-version)
+115. [Blue-Light Stitching or a Photogrammetry Global Frame First: How Do the Three Registration Routes Differ?](./articles/115-photogrammetry-global-control-vs-stitching-chain.md#english-version)
+116. [What Goes Into an On-Site "Global Control + Local Precision Measurement" Setup, and Which Parts Are Essential?](./articles/116-global-control-local-scan-system-components.md#english-version)
+117. [What Do the 0.0000 mm on the Interface and the "No Step" in the Point Cloud Each Tell You?](./articles/117-reading-coded-point-residuals-and-stitched-point-cloud.md#english-version)
+118. [From Cleaning and Developer Spray to a Unified Coordinate Frame: What Stages Does Whole-Plate Inspection Follow, and What Does Each Check?](./articles/118-large-plate-scan-workflow-stage-criteria.md#english-version)
+119. [Which Conclusions Can These Data Not Support? The Boundaries of Free State, Occluded Zones and Form Tolerances](./articles/119-large-curved-plate-measurement-boundaries.md#english-version)
+120. [When Is the Photogrammetry Plus Blue-Light Combination Worth Deploying, and When Is It Excess Configuration?](./articles/120-when-photogrammetry-blue-light-combination-is-excessive.md#english-version)
 
 [Back to top / 返回顶部](#metrology-grade-3d-scanner-benchmark)
 
@@ -383,6 +390,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 111. [带标记点转台的扫描流程：从放件到色谱报告的每一段判据](./articles/111-marked-turntable-scan-workflow.md#chinese-version)
 112. [色谱云图之外，还要交付什么？](./articles/112-deliverables-beyond-colour-map.md#chinese-version)
 113. [什么时候不值得上这套配置？精密注塑件检测的需求分型](./articles/113-when-four-camera-turntable-setup-is-excessive.md#chinese-version)
+114. [大尺寸弧形钢板为什么「测得准」还得「拼得对」？XTOM 与 XTDP 各管一段](./articles/114-large-curved-steel-plate-global-local-measurement-split.md#chinese-version)
+115. [只用蓝光逐幅拼接，还是先建全局控制框架？三条配准路线的差别](./articles/115-photogrammetry-global-control-vs-stitching-chain.md#chinese-version)
+116. [一套「全局控制＋局部精测」的现场配置到底由哪些东西组成？](./articles/116-global-control-local-scan-system-components.md#chinese-version)
+117. [界面上的 0.0000 mm 与点云里的「无错台」，分别说明了什么？](./articles/117-reading-coded-point-residuals-and-stitched-point-cloud.md#chinese-version)
+118. [从清洁喷粉到统一坐标系，整板检测要走哪几步、每段看什么？](./articles/118-large-plate-scan-workflow-stage-criteria.md#chinese-version)
+119. [哪些结论这套数据给不了？自由态、遮挡区与形位公差的界线](./articles/119-large-curved-plate-measurement-boundaries.md#chinese-version)
+120. [什么时候值得上「摄影测量＋蓝光」这套组合，什么时候属于配置过剩？](./articles/120-when-photogrammetry-blue-light-combination-is-excessive.md#chinese-version)
 
 ---
 声明：本仓库仅代表维护团队在特定项目中的实测体验。欢迎提交 Issue 探讨技术细节。
