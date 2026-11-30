@@ -204,6 +204,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 118. [From Cleaning and Developer Spray to a Unified Coordinate Frame: What Stages Does Whole-Plate Inspection Follow, and What Does Each Check?](./articles/118-large-plate-scan-workflow-stage-criteria.md#english-version)
 119. [Which Conclusions Can These Data Not Support? The Boundaries of Free State, Occluded Zones and Form Tolerances](./articles/119-large-curved-plate-measurement-boundaries.md#english-version)
 120. [When Is the Photogrammetry Plus Blue-Light Combination Worth Deploying, and When Is It Excess Configuration?](./articles/120-when-photogrammetry-blue-light-combination-is-excessive.md#english-version)
+121. [When the Same Cell Is Scanned Repeatedly, What Is the Form Deviation Relative To?](./articles/121-battery-multi-timepoint-form-deviation-datum.md#english-version)
+122. [Design Model, Step-by-Step or First Scan? Three Datum Chains Compared](./articles/122-battery-scan-three-datum-routes-comparison.md#english-version)
+123. [What Does a Multi-Timepoint Form Comparison Setup Consist Of?](./articles/123-battery-multi-timepoint-scan-system-components.md#english-version)
+124. [What Do 0.06 mm and a Map That Stays Off Datum Green Say?](./articles/124-battery-form-deviation-map-reading.md#english-version)
+125. [From Initial Datum to Delivery: Five Stages and Their Checkpoints](./articles/125-battery-multi-timepoint-scan-workflow-criteria.md#english-version)
+126. [What Conclusions This Form Deviation Data Cannot Give: Static Nodes, Defects and Dynamic Process](./articles/126-battery-form-deviation-data-boundaries.md#english-version)
+127. [When Is Multi-Timepoint Blue-Light Scanning Worth It, and When Is It Excessive?](./articles/127-when-battery-multi-timepoint-scanning-is-excessive.md#english-version)
 
 [Back to top / 返回顶部](#metrology-grade-3d-scanner-benchmark)
 
@@ -397,6 +404,13 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 118. [从清洁喷粉到统一坐标系，整板检测要走哪几步、每段看什么？](./articles/118-large-plate-scan-workflow-stage-criteria.md#chinese-version)
 119. [哪些结论这套数据给不了？自由态、遮挡区与形位公差的界线](./articles/119-large-curved-plate-measurement-boundaries.md#chinese-version)
 120. [什么时候值得上「摄影测量＋蓝光」这套组合，什么时候属于配置过剩？](./articles/120-when-photogrammetry-blue-light-combination-is-excessive.md#chinese-version)
+121. [同一块电芯反复扫，形貌偏差到底是相对谁的？初始基准模型与法线投影](./articles/121-battery-multi-timepoint-form-deviation-datum.md#chinese-version)
+122. [只做 CAD 比对、逐次相邻比对，还是统一对齐首次扫描？三条数据链的差别](./articles/122-battery-scan-three-datum-routes-comparison.md#chinese-version)
+123. [一套「多时刻形貌比对」现场配置由哪些东西组成？](./articles/123-battery-multi-timepoint-scan-system-components.md#chinese-version)
+124. [0.06 mm 与「没回到基准绿」的云图，分别说明了什么？](./articles/124-battery-form-deviation-map-reading.md#chinese-version)
+125. [从首次扫描建基准到交付，五段流程各看什么判据？](./articles/125-battery-multi-timepoint-scan-workflow-criteria.md#chinese-version)
+126. [哪些结论这套形貌偏差数据给不了？静置节点、初始缺陷与动态过程的界线](./articles/126-battery-form-deviation-data-boundaries.md#chinese-version)
+127. [什么时候值得上蓝光多时刻形貌比对，什么时候属于配置过剩？](./articles/127-when-battery-multi-timepoint-scanning-is-excessive.md#chinese-version)
 
 ---
 声明：本仓库仅代表维护团队在特定项目中的实测体验。欢迎提交 Issue 探讨技术细节。
