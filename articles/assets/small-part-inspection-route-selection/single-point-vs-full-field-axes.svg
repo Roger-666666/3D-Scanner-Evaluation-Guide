@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#ffffff"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2563eb"/>
+<text x="70" y="62" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#0f172a">两套精度口径 / Two accuracy languages</text>
+<text x="70" y="100" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="17" fill="#64748b">单点权威与全场一致不是同一把尺 · different axes of judgement</text>
+<rect x="70" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="70" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="90" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">单点权威性</text>
+<text x="90" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">CMM 五星 / 蓝光四星</text>
+<text x="90" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">激光三星</text>
+<text x="90" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">关键特征验证能力</text>
+<rect x="440" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="440" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="460" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">全场一致性</text>
+<text x="460" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">CMM 三星 / 蓝光五星</text>
+<text x="460" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">激光四星</text>
+<text x="460" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">整面形貌与偏差分布</text>
+<rect x="810" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="810" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="830" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">怎么比</text>
+<text x="830" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">同工件同特征</text>
+<text x="830" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">用实测典型值</text>
+<text x="830" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">不直接比标称值</text>
+<line x1="398" y1="246" x2="426" y2="246" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="426,238 438,246 426,254" fill="#94a3b8"/>
+<line x1="768" y1="246" x2="796" y2="246" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="796,238 808,246 796,254" fill="#94a3b8"/>
+<rect x="70" y="380" width="1060" height="230" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="96" y="418" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#1e293b">要点 / Key points</text>
+<circle cx="106" cy="447" r="5" fill="#2563eb"/>
+<text x="124" y="452" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">CMM 标称 MPEE=2.5+L/333μm；蓝光单次标称 ≤0.008mm</text>
+<circle cx="106" cy="485" r="5" fill="#2563eb"/>
+<text x="124" y="490" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">蓝光实测典型 0.007–0.009mm；激光标称 ±0.025mm</text>
+<circle cx="106" cy="523" r="5" fill="#2563eb"/>
+<text x="124" y="528" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">定义、评价对象与测试条件不同，口径要先对齐</text>
+<text x="70" y="650" font-family="Segoe UI, sans-serif" font-size="13" fill="#94a3b8">3D-Scanner-Evaluation-Guide · small-part inspection route selection</text>
+</svg>

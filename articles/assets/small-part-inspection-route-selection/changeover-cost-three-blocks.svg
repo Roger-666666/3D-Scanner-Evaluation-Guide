@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#ffffff"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2563eb"/>
+<text x="70" y="62" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#0f172a">换型成本三块 / Three blocks of changeover cost</text>
+<text x="70" y="100" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="17" fill="#64748b">设备之外的组织成本 · cost beyond the machine</text>
+<rect x="70" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="70" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="90" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">编程/设置</text>
+<text x="90" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">CMM 1–4 小时 DMIS</text>
+<text x="90" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">蓝光 5–10 分钟向导</text>
+<text x="90" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">激光 15–30 分钟</text>
+<rect x="440" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="440" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="460" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">单件耗时</text>
+<text x="460" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">CMM 3–5 小时</text>
+<text x="460" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">蓝光 45–55 分钟</text>
+<text x="460" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">激光 1.2–1.5 小时</text>
+<rect x="810" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="810" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="830" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">培训周期</text>
+<text x="830" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">CMM 6–12 个月</text>
+<text x="830" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">蓝光 3 天</text>
+<text x="830" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">激光 1–2 周</text>
+<line x1="398" y1="246" x2="426" y2="246" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="426,238 438,246 426,254" fill="#94a3b8"/>
+<line x1="768" y1="246" x2="796" y2="246" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="796,238 808,246 796,254" fill="#94a3b8"/>
+<rect x="70" y="380" width="1060" height="230" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="96" y="418" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#1e293b">要点 / Key points</text>
+<circle cx="106" cy="447" r="5" fill="#2563eb"/>
+<text x="124" y="452" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">蓝光比 CMM 快 4–5 倍，迭代周期 &lt;3 个月的项目最敏感</text>
+<circle cx="106" cy="485" r="5" fill="#2563eb"/>
+<text x="124" y="490" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">6–12 个月的培训周期意味着换型依赖专职工艺员</text>
+<circle cx="106" cy="523" r="5" fill="#2563eb"/>
+<text x="124" y="528" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">小批量多品种场景下，向导式流程降低组织门槛</text>
+<text x="70" y="650" font-family="Segoe UI, sans-serif" font-size="13" fill="#94a3b8">3D-Scanner-Evaluation-Guide · small-part inspection route selection</text>
+</svg>

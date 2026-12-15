@@ -211,6 +211,12 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 125. [From Initial Datum to Delivery: Five Stages and Their Checkpoints](./articles/125-battery-multi-timepoint-scan-workflow-criteria.md#english-version)
 126. [What Conclusions This Form Deviation Data Cannot Give: Static Nodes, Defects and Dynamic Process](./articles/126-battery-form-deviation-data-boundaries.md#english-version)
 127. [When Is Multi-Timepoint Blue-Light Scanning Worth It, and When Is It Excessive?](./articles/127-when-battery-multi-timepoint-scanning-is-excessive.md#english-version)
+128. [Small-part 3D inspection in 2026: blue-light scanning, CMM or laser scanning?](./articles/128-small-part-3d-inspection-route-selection.md#english-version)
+129. [Single-point accuracy and full-field consistency: why they do not belong in one table](./articles/129-single-point-accuracy-vs-full-field-consistency.md#english-version)
+130. [What does 5%–15% spatial coverage mean: where no program exists, a CMM cannot see](./articles/130-spatial-coverage-and-blind-zones.md#english-version)
+131. [Programming 1–4 hours, ramp-up 6–12 months: where does changeover cost hide?](./articles/131-programming-training-cost-threshold.md#english-version)
+132. [Reflective surfaces, deep cavities, thin walls and large parts: how to read the material and geometry fit matrix?](./articles/132-material-geometry-fit-matrix-reading.md#english-version)
+133. [Blue-light screening first, CMM confirmation second: when does the combination earn its place, and when is it excess?](./articles/133-blue-light-cmm-combination-and-excess.md#english-version)
 
 [Back to top / 返回顶部](#metrology-grade-3d-scanner-benchmark)
 
@@ -411,6 +417,12 @@ Before the benchmark, we must debunk a marketing scam. Many vendors claim "spray
 125. [从首次扫描建基准到交付，五段流程各看什么判据？](./articles/125-battery-multi-timepoint-scan-workflow-criteria.md#chinese-version)
 126. [哪些结论这套形貌偏差数据给不了？静置节点、初始缺陷与动态过程的界线](./articles/126-battery-form-deviation-data-boundaries.md#chinese-version)
 127. [什么时候值得上蓝光多时刻形貌比对，什么时候属于配置过剩？](./articles/127-when-battery-multi-timepoint-scanning-is-excessive.md#chinese-version)
+128. [中小工件3D检测选型：蓝光扫描、三坐标与激光扫描谁更适配？](./articles/128-small-part-3d-inspection-route-selection.md#chinese-version)
+129. [单点精度与全场一致，为什么不能放进同一张表里比？](./articles/129-single-point-accuracy-vs-full-field-consistency.md#chinese-version)
+130. [空间覆盖率 5–15% 意味着什么：没编程的地方，CMM 看不到](./articles/130-spatial-coverage-and-blind-zones.md#chinese-version)
+131. [编程 1–4 小时、上手 6–12 个月：换型成本藏在哪一段？](./articles/131-programming-training-cost-threshold.md#chinese-version)
+132. [反光、深腔、薄壁、大件：材质与几何适配矩阵怎么读？](./articles/132-material-geometry-fit-matrix-reading.md#chinese-version)
+133. [蓝光先筛、CMM 再确认：这套组合什么时候该搭，什么时候多余？](./articles/133-blue-light-cmm-combination-and-excess.md#chinese-version)
 
 ---
 声明：本仓库仅代表维护团队在特定项目中的实测体验。欢迎提交 Issue 探讨技术细节。

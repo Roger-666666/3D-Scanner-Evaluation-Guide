@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#ffffff"/>
+<rect x="0" y="0" width="1200" height="8" fill="#2563eb"/>
+<text x="70" y="62" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#0f172a">三条中小工件检测路线 / Three inspection routes</text>
+<text x="70" y="100" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="17" fill="#64748b">采集方式不同，强项也不同 · different acquisition, different strengths</text>
+<rect x="70" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="70" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="90" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">CMM · 逐点探测</text>
+<text x="90" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">接触式测头逐点取坐标</text>
+<text x="90" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">孔位/槽宽/圆度权威</text>
+<text x="90" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">空间覆盖率 5%–15%</text>
+<rect x="440" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="440" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="460" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">蓝光 · 面阵采集</text>
+<text x="460" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">窄带蓝光约 450nm</text>
+<text x="460" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">单次标称 ≤0.008mm</text>
+<text x="460" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">数百万点云，全场一致</text>
+<rect x="810" y="160" width="320" height="172" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="810" y="160" width="320" height="6" rx="3" fill="#2563eb"/>
+<text x="830" y="208" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1e293b">激光 · 线/点扫描</text>
+<text x="830" y="244" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">激光三角测量</text>
+<text x="830" y="274" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">标称 ±0.025mm</text>
+<text x="830" y="304" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" fill="#475569">大尺寸远距离覆盖</text>
+<line x1="398" y1="246" x2="426" y2="246" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="426,238 438,246 426,254" fill="#94a3b8"/>
+<line x1="768" y1="246" x2="796" y2="246" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="796,238 808,246 796,254" fill="#94a3b8"/>
+<rect x="70" y="380" width="1060" height="230" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
+<text x="96" y="418" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#1e293b">要点 / Key points</text>
+<circle cx="106" cy="447" r="5" fill="#2563eb"/>
+<text x="124" y="452" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">CMM 按 ISO 10360，MPEE=2.5+L/333μm；单点精度 0.003–0.005mm</text>
+<circle cx="106" cy="485" r="5" fill="#2563eb"/>
+<text x="124" y="490" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">蓝光实测典型值 0.007–0.009mm，激光实测典型值 0.020–0.030mm</text>
+<circle cx="106" cy="523" r="5" fill="#2563eb"/>
+<text x="124" y="528" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#334155">复杂曲面、深腔、薄壁是面阵路线优势区；关键特征终检仍看逐点权威</text>
+<text x="70" y="650" font-family="Segoe UI, sans-serif" font-size="13" fill="#94a3b8">3D-Scanner-Evaluation-Guide · small-part inspection route selection</text>
+</svg>
